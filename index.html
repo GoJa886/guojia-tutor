@@ -176,6 +176,17 @@
     width: 8px; height: 8px; border-radius: 50%; background: var(--primary); flex-shrink: 0;
   }
 
+  /* ========== Proof ========== */
+  .proof-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 800px; margin: 0 auto; }
+  .proof-card {
+    background: var(--white); border-radius: 16px; overflow: hidden;
+    box-shadow: var(--card-shadow); transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .proof-card:hover { transform: translateY(-4px); box-shadow: var(--card-shadow-hover); }
+  .proof-card img { width: 100%; display: block; }
+  .proof-label { text-align: center; padding: 14px; font-size: 15px; font-weight: 600; color: var(--text); }
+  @media (max-width: 768px) { .proof-grid { grid-template-columns: 1fr; } }
+
   /* ========== Teaching Method ========== */
   .method-steps { display: grid; gap: 20px; }
   .method-step {
@@ -233,6 +244,7 @@
       <li><a href="#subjects">擅长科目</a></li>
       <li><a href="#strengths">核心优势</a></li>
       <li><a href="#about">关于我</a></li>
+      <li><a href="#proof">成绩证明</a></li>
       <li><a href="#method">教学理念</a></li>
       <li><a href="#contact">联系我</a></li>
     </ul>
@@ -350,6 +362,24 @@
         <li><span class="trait-dot"></span>逻辑条理清晰，表达不绕弯</li>
         <li><span class="trait-dot"></span>真心希望每个学生学有所成</li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PROOF ==================== -->
+<section class="section" id="proof">
+  <div class="section-header">
+    <h2>成绩 & 录取证明</h2>
+    <p>真材实料，值得信赖</p>
+  </div>
+  <div class="proof-grid">
+    <div class="proof-card">
+      <img src="score.jpg" alt="高考成绩证明" loading="lazy">
+      <p class="proof-label">📊 高考成绩证明</p>
+    </div>
+    <div class="proof-card">
+      <img src="admission.jpg" alt="录取通知书" loading="lazy">
+      <p class="proof-label">🎓 录取通知书</p>
     </div>
   </div>
 </section>
