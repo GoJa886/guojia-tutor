@@ -3,275 +3,190 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>郭佳 | 数学 & 物理 家教</title>
+<title>郭佳 | 高中数学 & 物理 家教辅导</title>
 <style>
-  /* ========== Reset & Base ========== */
   *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-
   :root {
-    --primary: #4f46e5;
-    --primary-dark: #3730a3;
-    --primary-light: #e0e7ff;
-    --gold: #f59e0b;
-    --gold-light: #fef3c7;
-    --bg: #f8fafc;
-    --text: #1e293b;
-    --text-light: #64748b;
-    --white: #ffffff;
+    --primary: #4f46e5; --primary-dark: #3730a3; --primary-light: #e0e7ff;
+    --gold: #f59e0b; --gold-light: #fef3c7; --bg: #f8fafc;
+    --text: #1e293b; --text-light: #64748b; --white: #ffffff;
     --card-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 4px 16px rgba(0,0,0,0.04);
     --card-shadow-hover: 0 2px 6px rgba(0,0,0,0.08), 0 8px 32px rgba(0,0,0,0.06);
   }
-
   html { scroll-behavior: smooth; }
-
   body {
     font-family: 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans CN', 'Noto Sans CJK SC', sans-serif;
-    color: var(--text);
-    background: var(--bg);
-    line-height: 1.7;
-    -webkit-font-smoothing: antialiased;
+    color: var(--text); background: var(--bg); line-height: 1.7; -webkit-font-smoothing: antialiased;
   }
 
-  /* ========== Navigation ========== */
-  .nav {
-    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-    background: rgba(255,255,255,0.85);
-    backdrop-filter: blur(16px);
-    border-bottom: 1px solid rgba(0,0,0,0.06);
-    transition: all 0.3s;
-  }
-  .nav-inner {
-    max-width: 1100px; margin: 0 auto;
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 14px 24px;
-  }
+  /* Nav */
+  .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(255,255,255,0.85); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(0,0,0,0.06); }
+  .nav-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 14px 24px; }
   .nav-logo { font-size: 20px; font-weight: 700; color: var(--primary); letter-spacing: 2px; }
-  .nav-links { display: flex; gap: 28px; list-style: none; }
-  .nav-links a {
-    text-decoration: none; color: var(--text-light); font-size: 14px; font-weight: 500;
-    transition: color 0.2s; position: relative;
-  }
+  .nav-links { display: flex; gap: 24px; list-style: none; }
+  .nav-links a { text-decoration: none; color: var(--text-light); font-size: 14px; font-weight: 500; transition: color 0.2s; }
   .nav-links a:hover { color: var(--primary); }
 
-  /* ========== Hero ========== */
-  .hero {
-    padding: 140px 24px 80px;
-    background: linear-gradient(160deg, #eef2ff 0%, #e0e7ff 30%, #f8fafc 100%);
-    text-align: center;
-    position: relative;
-    overflow: hidden;
-  }
-  .hero::before {
-    content: ''; position: absolute;
-    width: 500px; height: 500px;
-    background: radial-gradient(circle, rgba(79,70,229,0.06) 0%, transparent 70%);
-    top: -100px; left: 50%; transform: translateX(-50%);
-  }
+  /* Hero */
+  .hero { padding: 140px 24px 80px; background: linear-gradient(160deg, #eef2ff 0%, #e0e7ff 30%, #f8fafc 100%); text-align: center; position: relative; overflow: hidden; }
+  .hero::before { content: ''; position: absolute; width: 500px; height: 500px; background: radial-gradient(circle, rgba(79,70,229,0.06) 0%, transparent 70%); top: -100px; left: 50%; transform: translateX(-50%); }
   .hero-content { position: relative; z-index: 1; max-width: 700px; margin: 0 auto; }
-  .hero-badge {
-    display: inline-block; background: var(--primary-light); color: var(--primary-dark);
-    padding: 6px 18px; border-radius: 20px; font-size: 14px; font-weight: 600;
-    margin-bottom: 24px; letter-spacing: 1px;
-  }
-  .hero h1 {
-    font-size: 48px; font-weight: 800; letter-spacing: 4px;
-    background: linear-gradient(135deg, #312e81 0%, #4f46e5 100%);
-    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-  .hero .tagline {
-    font-size: 18px; color: var(--text-light); margin-top: 8px; font-weight: 400;
-  }
-  .hero-score {
-    margin-top: 32px;
-    display: inline-flex; align-items: center; gap: 12px;
-    background: var(--white); padding: 16px 32px; border-radius: 16px;
-    box-shadow: var(--card-shadow);
-  }
-  .hero-score .num {
-    font-size: 52px; font-weight: 900; color: var(--gold); line-height: 1;
-  }
+  .hero-badge { display: inline-block; background: var(--primary-light); color: var(--primary-dark); padding: 6px 18px; border-radius: 20px; font-size: 14px; font-weight: 600; margin-bottom: 24px; letter-spacing: 1px; }
+  .hero h1 { font-size: 48px; font-weight: 800; letter-spacing: 4px; background: linear-gradient(135deg, #312e81 0%, #4f46e5 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+  .hero .tagline { font-size: 18px; color: var(--text-light); margin-top: 8px; }
+  .hero-info { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 16px; font-size: 14px; color: var(--text-light); }
+  .hero-info span { background: var(--white); padding: 4px 14px; border-radius: 14px; }
+  .hero-score { margin-top: 28px; display: inline-flex; align-items: center; gap: 12px; background: var(--white); padding: 16px 32px; border-radius: 16px; box-shadow: var(--card-shadow); }
+  .hero-score .num { font-size: 52px; font-weight: 900; color: var(--gold); line-height: 1; }
   .hero-score .label { font-size: 14px; color: var(--text-light); text-align: left; }
   .hero-score .label strong { display: block; font-size: 18px; color: var(--text); }
-  .hero-contact {
-    margin-top: 28px; font-size: 15px; color: var(--text-light);
-  }
+  .hero-contact { margin-top: 28px; font-size: 15px; color: var(--text-light); }
   .hero-contact span { margin: 0 8px; }
 
-  /* ========== Sections ========== */
-  .section {
-    max-width: 1100px; margin: 0 auto; padding: 80px 24px;
-  }
-  .section-header {
-    text-align: center; margin-bottom: 52px;
-  }
-  .section-header h2 {
-    font-size: 32px; font-weight: 700; color: var(--text); letter-spacing: 2px;
-  }
+  /* Score Breakdown */
+  .score-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; max-width: 700px; margin: 28px auto 0; }
+  .score-item { background: var(--white); border-radius: 12px; padding: 14px 8px; box-shadow: var(--card-shadow); }
+  .score-item .subj { font-size: 12px; color: var(--text-light); }
+  .score-item .val { font-size: 24px; font-weight: 800; color: var(--text); }
+  .score-item.total .val { color: var(--primary); }
+  .score-note { margin-top: 14px; font-size: 13px; color: var(--text-light); }
+
+  /* Sections */
+  .section { max-width: 1100px; margin: 0 auto; padding: 80px 24px; }
+  .section-header { text-align: center; margin-bottom: 52px; }
+  .section-header h2 { font-size: 32px; font-weight: 700; letter-spacing: 2px; }
   .section-header p { color: var(--text-light); margin-top: 8px; font-size: 16px; }
 
-  /* ========== Subjects ========== */
-  .subjects-grid {
-    display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px;
-  }
-  .subject-card {
-    background: var(--white); border-radius: 16px; padding: 40px 32px;
-    box-shadow: var(--card-shadow); text-align: center;
-    transition: transform 0.3s, box-shadow 0.3s;
-    position: relative; overflow: hidden;
-  }
+  /* Subjects */
+  .subjects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .subject-card { background: var(--white); border-radius: 16px; padding: 40px 32px; box-shadow: var(--card-shadow); text-align: center; transition: transform 0.3s, box-shadow 0.3s; position: relative; overflow: hidden; }
   .subject-card:hover { transform: translateY(-4px); box-shadow: var(--card-shadow-hover); }
-  .subject-card::after {
-    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
-  }
+  .subject-card::after { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; }
   .subject-card.math::after { background: linear-gradient(90deg, #4f46e5, #818cf8); }
   .subject-card.physics::after { background: linear-gradient(90deg, #0891b2, #22d3ee); }
-
   .subject-icon { font-size: 48px; margin-bottom: 16px; }
   .subject-card h3 { font-size: 22px; font-weight: 700; margin-bottom: 4px; }
   .subject-card .level { color: var(--text-light); font-size: 14px; margin-bottom: 16px; }
   .subject-features { list-style: none; text-align: left; display: inline-block; }
-  .subject-features li {
-    font-size: 14px; color: var(--text-light); padding: 4px 0;
-    display: flex; align-items: center; gap: 8px;
-  }
+  .subject-features li { font-size: 14px; color: var(--text-light); padding: 4px 0; display: flex; align-items: center; gap: 8px; }
   .subject-features li::before { content: '✓'; color: #10b981; font-weight: 700; }
 
-  /* ========== Strengths ========== */
-  .strengths-grid {
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
-  }
-  .strength-card {
-    background: var(--white); border-radius: 16px; padding: 36px 28px;
-    box-shadow: var(--card-shadow); text-align: center;
-    transition: transform 0.3s, box-shadow 0.3s;
-  }
+  /* Strengths */
+  .strengths-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .strength-card { background: var(--white); border-radius: 16px; padding: 36px 28px; box-shadow: var(--card-shadow); text-align: center; transition: transform 0.3s, box-shadow 0.3s; }
   .strength-card:hover { transform: translateY(-4px); box-shadow: var(--card-shadow-hover); }
-  .strength-icon { width: 56px; height: 56px; margin: 0 auto 16px; border-radius: 14px;
-    display: flex; align-items: center; justify-content: center; font-size: 28px; }
-  .strength-icon.blue { background: #eef2ff; }
-  .strength-icon.amber { background: #fffbeb; }
-  .strength-icon.green { background: #ecfdf5; }
+  .strength-icon { width: 56px; height: 56px; margin: 0 auto 16px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 28px; }
+  .strength-icon.blue { background: #eef2ff; } .strength-icon.amber { background: #fffbeb; } .strength-icon.green { background: #ecfdf5; }
   .strength-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; }
   .strength-card p { font-size: 14px; color: var(--text-light); line-height: 1.7; }
 
-  /* ========== About / Personality ========== */
-  .about-row {
-    display: flex; gap: 24px; align-items: stretch;
-  }
-  .about-card {
-    flex: 1; background: var(--white); border-radius: 16px; padding: 36px 28px;
-    box-shadow: var(--card-shadow);
-  }
-  .about-card h3 {
-    font-size: 18px; font-weight: 700; margin-bottom: 16px;
-    display: flex; align-items: center; gap: 8px;
-  }
+  /* About */
+  .about-row { display: flex; gap: 24px; }
+  .about-card { flex: 1; background: var(--white); border-radius: 16px; padding: 36px 28px; box-shadow: var(--card-shadow); }
+  .about-card h3 { font-size: 18px; font-weight: 700; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; }
   .about-card p { font-size: 14px; color: var(--text-light); line-height: 1.9; }
   .trait-list { list-style: none; display: grid; gap: 10px; }
-  .trait-list li {
-    display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--text-light);
-  }
-  .trait-dot {
-    width: 8px; height: 8px; border-radius: 50%; background: var(--primary); flex-shrink: 0;
-  }
+  .trait-list li { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--text-light); }
+  .trait-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--primary); flex-shrink: 0; }
 
-  /* ========== Proof ========== */
+  /* Experience */
+  .exp-card { max-width: 800px; margin: 0 auto; background: var(--white); border-radius: 16px; padding: 36px 32px; box-shadow: var(--card-shadow); border-left: 4px solid #10b981; }
+  .exp-card h3 { font-size: 20px; font-weight: 700; color: #10b981; margin-bottom: 12px; }
+  .exp-card p { font-size: 15px; color: var(--text-light); line-height: 1.9; }
+
+  /* Proof */
   .proof-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 800px; margin: 0 auto; }
-  .proof-card {
-    background: var(--white); border-radius: 16px; overflow: hidden;
-    box-shadow: var(--card-shadow); transition: transform 0.3s, box-shadow 0.3s;
-  }
+  .proof-card { background: var(--white); border-radius: 16px; overflow: hidden; box-shadow: var(--card-shadow); transition: transform 0.3s, box-shadow 0.3s; }
   .proof-card:hover { transform: translateY(-4px); box-shadow: var(--card-shadow-hover); }
   .proof-card img { width: 100%; display: block; }
   .proof-label { text-align: center; padding: 14px; font-size: 15px; font-weight: 600; color: var(--text); }
-  @media (max-width: 768px) { .proof-grid { grid-template-columns: 1fr; } }
 
-  /* ========== Teaching Method ========== */
-  .method-steps { display: grid; gap: 20px; }
-  .method-step {
-    display: flex; gap: 20px; align-items: flex-start;
-    background: var(--white); border-radius: 14px; padding: 28px;
-    box-shadow: var(--card-shadow);
-    transition: transform 0.3s;
-  }
+  /* Method */
+  .method-steps { display: grid; gap: 20px; max-width: 800px; margin: 0 auto; }
+  .method-step { display: flex; gap: 20px; align-items: flex-start; background: var(--white); border-radius: 14px; padding: 28px; box-shadow: var(--card-shadow); transition: transform 0.3s; }
   .method-step:hover { transform: translateX(6px); }
-  .step-num {
-    width: 44px; height: 44px; border-radius: 12px;
-    background: var(--primary); color: #fff;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 20px; font-weight: 800; flex-shrink: 0;
-  }
+  .step-num { width: 44px; height: 44px; border-radius: 12px; background: var(--primary); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 800; flex-shrink: 0; }
   .step-content h4 { font-size: 16px; font-weight: 700; margin-bottom: 4px; }
   .step-content p { font-size: 14px; color: var(--text-light); }
 
-  /* ========== CTA ========== */
-  .cta {
-    text-align: center; padding: 80px 24px;
-    background: linear-gradient(160deg, #312e81 0%, #4f46e5 100%);
-    color: #fff;
-  }
+  /* Self-evaluation */
+  .eval-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; max-width: 900px; margin: 0 auto; }
+  .eval-card { background: var(--white); border-radius: 14px; padding: 24px 16px; text-align: center; box-shadow: var(--card-shadow); }
+  .eval-card .icon { font-size: 32px; margin-bottom: 8px; }
+  .eval-card h4 { font-size: 15px; font-weight: 700; color: var(--text); }
+  .eval-card p { font-size: 13px; color: var(--text-light); margin-top: 4px; }
+
+  /* CTA */
+  .cta { text-align: center; padding: 80px 24px; background: linear-gradient(160deg, #312e81 0%, #4f46e5 100%); color: #fff; }
   .cta h2 { font-size: 32px; font-weight: 700; letter-spacing: 2px; margin-bottom: 12px; }
   .cta p { font-size: 16px; opacity: 0.85; margin-bottom: 32px; max-width: 500px; margin-left: auto; margin-right: auto; }
   .cta-info { display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; }
   .cta-item { display: flex; align-items: center; gap: 10px; font-size: 16px; }
   .cta-item .cta-icon { font-size: 24px; }
+  .footer { text-align: center; padding: 28px 24px; font-size: 13px; color: var(--text-light); }
 
-  /* ========== Footer ========== */
-  .footer {
-    text-align: center; padding: 28px 24px; font-size: 13px; color: var(--text-light);
-  }
-
-  /* ========== Responsive ========== */
   @media (max-width: 768px) {
     .hero h1 { font-size: 34px; }
     .hero-score .num { font-size: 40px; }
-    .subjects-grid,
-    .strengths-grid { grid-template-columns: 1fr; }
+    .score-grid { grid-template-columns: repeat(3, 1fr); }
+    .subjects-grid, .strengths-grid { grid-template-columns: 1fr; }
     .about-row { flex-direction: column; }
+    .eval-grid { grid-template-columns: repeat(2, 1fr); }
     .nav-links { display: none; }
     .cta-info { gap: 20px; }
   }
+  @media (max-width: 480px) { .score-grid { grid-template-columns: repeat(2, 1fr); } }
 </style>
 </head>
 <body>
 
-<!-- ==================== NAV ==================== -->
+<!-- NAV -->
 <nav class="nav">
   <div class="nav-inner">
     <div class="nav-logo">郭 佳</div>
     <ul class="nav-links">
       <li><a href="#subjects">擅长科目</a></li>
       <li><a href="#strengths">核心优势</a></li>
+      <li><a href="#experience">家教经验</a></li>
       <li><a href="#about">关于我</a></li>
       <li><a href="#proof">成绩证明</a></li>
       <li><a href="#method">教学理念</a></li>
-      <li><a href="#contact">联系我</a></li>
     </ul>
   </div>
 </nav>
 
-<!-- ==================== HERO ==================== -->
+<!-- HERO -->
 <section class="hero">
   <div class="hero-content">
-    <div class="hero-badge">📐 数学 & 物理 家教辅导</div>
+    <div class="hero-badge">📐 高中数学 & 物理 · 全科辅导</div>
     <h1>郭 佳</h1>
-    <p class="tagline">南方科技大学 ｜ 理学院 本科在读</p>
+    <p class="tagline">南方科技大学 · 计算机科学与技术 · 大一</p>
+    <div class="hero-info">
+      <span>📍 深圳</span><span>👤 男</span><span>🏫 高中四大重点班</span>
+    </div>
     <div class="hero-score">
       <span class="num">646</span>
-      <span class="label"><strong>高考总分</strong>数学 · 物理 突出</span>
+      <span class="label"><strong>2026 年新高考一卷</strong></span>
     </div>
+    <div class="score-grid">
+      <div class="score-item"><div class="subj">语文</div><div class="val">129</div></div>
+      <div class="score-item"><div class="subj">数学</div><div class="val">119</div></div>
+      <div class="score-item"><div class="subj">英语</div><div class="val">135</div></div>
+      <div class="score-item"><div class="subj">化学</div><div class="val">91</div></div>
+      <div class="score-item total"><div class="subj">总分</div><div class="val">646</div></div>
+    </div>
+    <p class="score-note">📊 一模、二模市排名均前 1000，数学 115+，英语 125+</p>
     <div class="hero-contact">
-      📍 深圳 · 南山区 <span>|</span> 📞 [待填写] <span>|</span> 💬 [待填写]
+      📍 深圳 <span>|</span> 📞 [待填写] <span>|</span> 💬 [待填写]
     </div>
   </div>
 </section>
 
-<!-- ==================== SUBJECTS ==================== -->
+<!-- SUBJECTS -->
 <section class="section" id="subjects">
   <div class="section-header">
     <h2>擅长科目</h2>
-    <p>高考 646 分，数学与物理功底扎实</p>
+    <p>文理兼修，可全科辅导，数学物理尤为突出</p>
   </div>
   <div class="subjects-grid">
     <div class="subject-card math">
@@ -279,10 +194,10 @@
       <h3>数学</h3>
       <p class="level">高中数学 · 初中数学</p>
       <ul class="subject-features">
-        <li>函数、数列、解析几何</li>
-        <li>导数、概率统计、向量</li>
-        <li>系统性思维训练</li>
-        <li>高考真题深度剖析</li>
+        <li>函数、数列、解析几何、导数</li>
+        <li>概率统计、向量、立体几何</li>
+        <li>拥有完整学习体系与错题笔记</li>
+        <li>高考裸分 119，一二模均 115+</li>
       </ul>
     </div>
     <div class="subject-card physics">
@@ -290,84 +205,111 @@
       <h3>物理</h3>
       <p class="level">高中物理 · 初中物理</p>
       <ul class="subject-features">
-        <li>力学、电磁学、热学</li>
-        <li>光学、近代物理入门</li>
-        <li>物理模型归纳总结</li>
-        <li>实验思维与解题技巧</li>
+        <li>力学、电磁学、热学、光学</li>
+        <li>物理模型归纳与解题技巧</li>
+        <li>高中物理竞赛社团经历</li>
+        <li>分析能力强，善于拆解复杂问题</li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- ==================== STRENGTHS ==================== -->
+<!-- STRENGTHS -->
 <section class="section" id="strengths" style="background:#fff;">
   <div class="section-header">
     <h2>核心优势</h2>
-    <p>不只是教知识，更注重培养思维</p>
+    <p>不止教知识，更教方法与思维</p>
   </div>
   <div class="strengths-grid">
     <div class="strength-card">
       <div class="strength-icon amber">🏆</div>
-      <h3>高考实战经验</h3>
-      <p>高考总分 646 分，亲身经历高考，深谙考点分布与应试策略，能带给学生最实用的提分方法。</p>
+      <h3>高考实战</h3>
+      <p>2026 新高考一卷 646 分，亲身经历新高考，深谙考点分布与应试策略。</p>
     </div>
     <div class="strength-card">
       <div class="strength-icon blue">🧠</div>
-      <h3>数理思维训练</h3>
-      <p>不鼓励机械刷题，注重概念理解与逻辑推导，帮助学生建立自己的知识框架和解题体系。</p>
+      <h3>完整学习体系</h3>
+      <p>数学物理拥有自己的知识框架，错题与知识点笔记整理清晰完整，可直接分享给学生。</p>
     </div>
     <div class="strength-card">
       <div class="strength-icon green">🗣️</div>
-      <h3>善于沟通讲解</h3>
-      <p>性格开朗外向，能用通俗易懂的语言把抽象概念讲透，学生在轻松氛围中自然理解难点。</p>
+      <h3>善于沟通</h3>
+      <p>性格外向积极，表达能力强，能把抽象概念用通俗语言讲透，学生在轻松氛围中自然理解。</p>
     </div>
     <div class="strength-card">
-      <div class="strength-icon blue">🎯</div>
-      <h3>因材施教</h3>
-      <p>根据每个学生的基础、目标和薄弱点，定制个性化辅导方案，不搞"一刀切"式教学。</p>
+      <div class="strength-icon blue">🤖</div>
+      <h3>AI 辅助学习</h3>
+      <p>掌握多种 AI 工具，擅长运用 AI 辅助学习、分析试题，帮助学生高效发现薄弱点。</p>
     </div>
     <div class="strength-card">
       <div class="strength-icon amber">📊</div>
-      <h3>错题管理系统</h3>
-      <p>帮助学生建立错题本，定期复盘错因，从错误中提炼规律，避免同样问题反复丢分。</p>
+      <h3>理科竞赛背景</h3>
+      <p>高中参加物理竞赛社团，多次获理科单科优秀奖，具备较强的理科分析与推理能力。</p>
     </div>
     <div class="strength-card">
       <div class="strength-icon green">🤝</div>
       <h3>亦师亦友</h3>
-      <p>年龄接近，沟通无障碍。既能严格要求学习质量，又能像朋友一样交流，学生更愿意主动提问。</p>
+      <p>希望与学生建立良好互动关系，在知识获取之余，引导学生增加对自身成长的思考。</p>
     </div>
   </div>
 </section>
 
-<!-- ==================== ABOUT ==================== -->
-<section class="section" id="about">
+<!-- EXPERIENCE -->
+<section class="section" id="experience">
   <div class="section-header">
-    <h2>关于我</h2>
+    <h2>家教经验</h2>
   </div>
+  <div class="exp-card">
+    <h3>📈 高三数学辅导 — 提分 20+</h3>
+    <p>
+      辅导一名高三学生数学科目，短时间内从分析试卷入手，精准定位薄弱知识板块，
+      针对性地制定学习方法和题目训练计划，最终实现数学成绩提升 <strong>20 分以上</strong>。
+      擅长帮助学生在短期内积累做题经验，拓展思维方法，快速突破瓶颈。
+    </p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about" style="background:#fff;">
+  <div class="section-header"><h2>关于我</h2></div>
   <div class="about-row">
     <div class="about-card">
       <h3>🎓 教育背景</h3>
       <p>
-        现就读于 <strong>南方科技大学</strong> 理学院。<br>
-        高考总分 <strong style="color:#f59e0b;font-size:20px;">646</strong> 分，其中数学和物理成绩尤为突出。<br>
-        对理科学习有自己的一套方法体系，希望把这些经验分享给更多学生。
+        <strong>南方科技大学</strong> · 计算机科学与技术 · 大一<br>
+        高中毕业于 <strong>深圳四大重点班</strong><br>
+        2026 年新高考一卷总分 <strong style="color:#f59e0b;font-size:20px;">646</strong> 分<br>
+        一模、二模市排名均前 1000<br>
+        多次获得理科单科优秀奖<br>
+        高中物理竞赛社团成员
       </p>
     </div>
     <div class="about-card">
-      <h3>✨ 性格特点</h3>
-      <ul class="trait-list">
-        <li><span class="trait-dot"></span>性格外向开朗，喜欢与人交流</li>
-        <li><span class="trait-dot"></span>耐心细致，不怕学生反复提问</li>
-        <li><span class="trait-dot"></span>讲课生动形象，善用生活类比</li>
-        <li><span class="trait-dot"></span>逻辑条理清晰，表达不绕弯</li>
-        <li><span class="trait-dot"></span>真心希望每个学生学有所成</li>
-      </ul>
+      <h3>🙋 自我介绍</h3>
+      <p>
+        文理兼修，可<strong>全科辅导</strong>。数学物理有自己完整的学习体系，
+        错题和知识点笔记整理清晰完整。性格外向积极，善于沟通，
+        会跟学生分享自己的学习心得和感悟。掌握多种 AI 工具，
+        擅长运用 AI 辅助学习与分析试题。<br>
+        🎯 <strong>适合短期内想积累做题经验、拓展思维方法的学生。</strong>
+      </p>
     </div>
   </div>
 </section>
 
-<!-- ==================== PROOF ==================== -->
-<section class="section" id="proof">
+<!-- SELF EVALUATION -->
+<section class="section">
+  <div class="section-header"><h2>自我评价</h2></div>
+  <div class="eval-grid">
+    <div class="eval-card"><div class="icon">🤝</div><h4>相处融洽</h4><p>与学生关系良好</p></div>
+    <div class="eval-card"><div class="icon">💬</div><h4>表达能力强</h4><p>沟通清晰高效</p></div>
+    <div class="eval-card"><div class="icon">💙</div><h4>包容耐心</h4><p>不怕反复提问</p></div>
+    <div class="eval-card"><div class="icon">⚽</div><h4>热爱运动</h4><p>积极阳光向上</p></div>
+  </div>
+</section>
+
+<!-- PROOF -->
+<section class="section" id="proof" style="background:#fff;">
   <div class="section-header">
     <h2>成绩 & 录取证明</h2>
     <p>真材实料，值得信赖</p>
@@ -379,53 +321,53 @@
     </div>
     <div class="proof-card">
       <img src="admission.jpg" alt="录取通知书" loading="lazy">
-      <p class="proof-label">🎓 录取通知书</p>
+      <p class="proof-label">🎓 南方科技大学录取通知书</p>
     </div>
   </div>
 </section>
 
-<!-- ==================== METHOD ==================== -->
-<section class="section" id="method" style="background:#fff;">
+<!-- METHOD -->
+<section class="section" id="method">
   <div class="section-header">
     <h2>教学理念与方法</h2>
     <p>授人以鱼，不如授人以渔</p>
   </div>
-  <div class="method-steps" style="max-width:800px;margin:0 auto;">
+  <div class="method-steps">
     <div class="method-step">
       <div class="step-num">1</div>
       <div class="step-content">
-        <h4>诊断摸底</h4>
-        <p>先了解学生当前水平、知识薄弱点和学习习惯，找出"卡住"的真正原因。</p>
+        <h4>诊断摸底 + 试卷分析</h4>
+        <p>从试卷入手，精准定位薄弱知识板块，找到"卡住"的真正原因，制定针对性方案。</p>
       </div>
     </div>
     <div class="method-step">
       <div class="step-num">2</div>
       <div class="step-content">
-        <h4>概念重建</h4>
-        <p>从最基础的概念讲起，用生活实例和直观方式帮助学生真正理解，而不是死记公式。</p>
+        <h4>概念重建 + 方法归纳</h4>
+        <p>用自己的完整知识体系帮助学生真正理解概念，总结题型规律和解题模板。</p>
       </div>
     </div>
     <div class="method-step">
       <div class="step-num">3</div>
       <div class="step-content">
-        <h4>方法归纳</h4>
-        <p>总结题型规律和解题模板，让学生看到题目就知道从哪个角度入手。</p>
+        <h4>AI 辅助精准训练</h4>
+        <p>借助 AI 工具分析试题规律，辅助选题训练，让每一道题都练在刀刃上。</p>
       </div>
     </div>
     <div class="method-step">
       <div class="step-num">4</div>
       <div class="step-content">
-        <h4>实战训练 + 错题复盘</h4>
-        <p>精选针对性练习，配合错题分析，确保每个错误都变成进步的阶梯。</p>
+        <h4>错题复盘 + 思维拓展</h4>
+        <p>分享完整的错题整理方法，定期复盘，从错误中成长，拓展解题思维方式。</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ==================== CTA ==================== -->
+<!-- CTA -->
 <section class="cta" id="contact">
-  <h2>让数理学习不再困难</h2>
-  <p>如果你希望在数学或物理上取得进步，欢迎联系我，一起制定学习计划。</p>
+  <h2>想提升数学或物理成绩？</h2>
+  <p>短期内积累做题经验、拓展思维方法，欢迎联系我聊聊学习计划。</p>
   <div class="cta-info">
     <div class="cta-item"><span class="cta-icon">📞</span> [待填写]</div>
     <div class="cta-item"><span class="cta-icon">📧</span> [待填写]</div>
@@ -433,9 +375,7 @@
   </div>
 </section>
 
-<footer class="footer">
-  © 2026 郭佳 · 保留所有权利
-</footer>
+<footer class="footer">© 2026 郭佳 · 保留所有权利</footer>
 
 </body>
 </html>
